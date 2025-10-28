@@ -1,0 +1,21 @@
+[
+    {
+        "id": "riscv-registers-note",
+        "title": "RISC-V 整数寄存器与调用约定",
+        "category": "computer-organization-design",
+        "subcategory": "instruction-set-architecture",
+        "tags": [
+            "riscv",
+            "abi",
+            "calling-convention"
+        ],
+        "path": "categories/computer-organization-design/instruction-set-architecture/riscv-registers.md",
+        "created": "2025-10-28",
+        "updated": "2025-10-28",
+        "author": "用户",
+        "source": "用户提供表 + psABI 核验",
+        "summary": "x0–x31 别名、角色与保存约定",
+        "type": "add",
+        "change_summary": "新增 ISA 子类笔记"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "id": "remain-riscv-regs-verify",
+        "title": "20251028-riscv-registers-verify.md",
+        "category": "remain",
+        "tags": [
+            "verify",
+            "riscv",
+            "abi"
+        ],
+        "path": "remain/20251028-riscv-registers-verify.md",
+        "created": "2025-10-28",
+        "updated": "2025-10-28",
+        "author": "用户",
+        "source": "用户提供寄存器表",
+        "summary": "核验 RISC-V 寄存器保存约定并征求确认",
+        "type": "remain",
+        "change_summary": "新增 remain 条目等待确认"
+    }
+]

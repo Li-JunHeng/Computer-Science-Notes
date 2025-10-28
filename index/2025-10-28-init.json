@@ -1,0 +1,67 @@
+[
+    {
+        "id": "init-README",
+        "title": "README.md",
+        "category": "root",
+        "tags": [
+            "init"
+        ],
+        "path": "README.md",
+        "created": "2025-10-28",
+        "updated": "2025-10-28",
+        "author": "用户",
+        "source": "初始化指令",
+        "summary": "创建根级说明",
+        "type": "init",
+        "change_summary": "新增文件"
+    },
+    {
+        "id": "init-GUIDES",
+        "title": "GUIDES.md",
+        "category": "root",
+        "tags": [
+            "init"
+        ],
+        "path": "GUIDES.md",
+        "created": "2025-10-28",
+        "updated": "2025-10-28",
+        "author": "用户",
+        "source": "初始化指令",
+        "summary": "创建指南",
+        "type": "init",
+        "change_summary": "新增文件"
+    },
+    {
+        "id": "init-remain-readme",
+        "title": "remain/README.md",
+        "category": "remain",
+        "tags": [
+            "init"
+        ],
+        "path": "remain/README.md",
+        "created": "2025-10-28",
+        "updated": "2025-10-28",
+        "author": "用户",
+        "source": "初始化指令",
+        "summary": "创建 remain 使用说明",
+        "type": "init",
+        "change_summary": "新增文件"
+    },
+    {
+        "id": "init-category",
+        "title": "categories/computer-organization-design/",
+        "category": "computer-organization-design",
+        "tags": [
+            "init",
+            "category"
+        ],
+        "path": "categories/computer-organization-design/",
+        "created": "2025-10-28",
+        "updated": "2025-10-28",
+        "author": "用户",
+        "source": "初始化指令",
+        "summary": "创建计组目录与说明",
+        "type": "init",
+        "change_summary": "新增目录与 README"
+    }
+]
